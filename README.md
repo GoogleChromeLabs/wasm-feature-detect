@@ -6,7 +6,7 @@ A small library to detect which features of WebAssembly are supported.
 - ✅ Tree-shakable (only bundle the detectors you use)
 - ✅ Provided as an ES6, CommonJS and UMD module.
 - ✅ CSP compatible
-- ✅ All detectors add up to only ~1020B gzipped
+- ✅ All detectors add up to only ~1050B gzipped
 
 ## Installation
 
@@ -56,6 +56,7 @@ All detectors return a `Promise<bool>`.
 | --------------------------- | ------------------------------------------------------------------------------------------------------------ |
 | `bigInt()`                  | [BigInt integration](https://github.com/WebAssembly/JS-BigInt-integration)                                   |
 | `bulkMemory()`              | [Bulk memory operations](https://github.com/webassembly/bulk-memory-operations)                              |
+| `compactImportSection()`    | [Compact Import Section](https://github.com/WebAssembly/compact-import-section)                              |
 | `exceptions()`              | [Legacy Exception Handling](https://github.com/WebAssembly/exception-handling)                               |
 | `exceptionsFinal()`         | [Exception Handling with exnref](https://github.com/WebAssembly/exception-handling)                          |
 | `extendedConst()`           | [Extented Const Expressesions](https://github.com/WebAssembly/extended-const)                                |
